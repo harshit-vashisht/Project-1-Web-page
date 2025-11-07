@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Semantic Web Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f7f9fc;
+            margin: 0;
+        }
+
+        header {
+            background: rgb(8, 8, 163);
+            color: #fff;
+            padding: 30px;
+            margin: 20px;
+            text-align: center;
+            border-radius: 10px;
+            box-shadow: black 0px 4px 30px;
+            padding: 30px;
+        }
+
+        nav {
+            margin: 20px;
+            text-align: center;
+            border-radius: 10px;
+            backdrop-filter: blur(10px);
+            box-shadow: black 0px 4px 30px;
+            padding: 30px;
+        }
+
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+        }
+
+        .container {
+            width: 60%;
+            margin: 0 auto;
+            background: #fff;
+            border-radius: 6px;
+            padding: 20px 30px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+        }
+
+        section {
+            margin-bottom: 30px;
+        }
+
+        .service-row {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 25px;
+            box-shadow: black 0px 4px 30px;
+            padding: 30px;
+            border-radius: 10px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .service-row:hover {
+            transform: translateY(-5px);
+            box-shadow: black 0px 8px 40px;
+        }
+
+        .service-img {
+            margin-right: 18px;
+        }
+
+        .service-img img {
+            width: 170px;
+            height: 170px;
+            border-radius: 7px;
+            object-fit: cover;
+        }
+
+        h1 {
+            margin-bottom: 8px;
+        }
+
+        h2 {
+            margin-bottom: 6px;
+        }
+
+        footer {
+            background-color: black;
+            text-align: center;
+            color: white;
+            margin: 30px;
+            padding: 40px;
+            font-size: x-large;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>My Semantic Web Page</h1>
+        <div>Using modern HTML5 structure</div>
+    </header>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="#">About</a>
+        <a href="#">Services</a>
+        <a href="#">Contact</a>
+    </nav>
+    <div class="container">
+
+        <section>
+            <div class="service-row">
+                <div class="service-img">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/1/10/IC_engine.JPG" alt="Ad">
+                </div>
+                <div>
+                    <h2>V6 engine</h2>
+                    <p>"V6" redirects here. For other uses, see V6 (disambiguation).
+                        <BR>
+                        A V6 engine is a six-cylinder piston engine where the cylinders share a common crankshaft and
+                        are arranged in a V configuration.
+                    </p>
+                </div>
+            </div>
+            <div class="service-row">
+                <div class="service-img">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/4/42/Aero4G11.jpg" alt="Ad">
+                </div>
+                <div>
+                    <h2>V8 engine</h2>
+                    <p>"V8" and "Small block" redirect here. For other uses, see V8 (disambiguation), V8 engine
+                        (disambiguation), and Small block (disambiguation).
+                        <BR>
+                        A V8 engine is an eight-cylinder piston engine where the cylinders share a common crankshaft and
+                        are arranged in a V configuration.
+                    </p>
+                </div>
+            </div>
+            <div class="service-row">
+                <div class="service-img">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/1/1e/Porsche_3512_engine_rear-left_2019_Prototyp_Museum.jpg"
+                        alt="Ad">
+                </div>
+                <div>
+                    <h2>V12 engine</h2>
+                    <p>A V12 engine is a twelve-cylinder piston engine where two banks of six cylinders are arranged in
+                        a V configuration around a common crankshaft. V12 engines are more common than V10 engines.
+                        However, they are less common than V8 engines.</p>
+                </div>
+            </div>
+        </section>
+    </div>
+    <footer>
+        &copy; 2025 My Website | All Rights Reserved
+    </footer>
+</body>
+
+</html>
